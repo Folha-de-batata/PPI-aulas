@@ -7,14 +7,14 @@
 </head>
 <body>
 
-<form action="" method="GET">
+<form action="8.php" method="GET">
     <label for="numeros">números</label>
-    <input id="numeros" type="text">
+    <input name="numeros" type="text">
     <input type="submit" value="Somar">
 </form>
     <?php
-        if(isset($_GET ["num"])){
-            $num = explode(" ", $_GET["num"]);
+        if(isset($_GET ["numeros"])){
+            $num = explode(" ", $_GET["numeros"]);
             $soma = 0;
             for($i = 0; $i < count($num); $i++){
                 $soma = $soma + floatval($num[$i]);
